@@ -1,0 +1,5 @@
+{
+    "name": "Tic-Tac-Toe AI",
+    "image": "mcr.microsoft.com/devcontainers/python:1-3.13",
+    "postCreateCommand": "pip install pygame"
+}

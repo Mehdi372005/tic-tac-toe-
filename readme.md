@@ -23,10 +23,14 @@ The project uses the Minimax algorithm to evaluate possible moves and make optim
 
 ## Installation
 
-Install the required dependency:
+### Option 1: Local Installation
+
+Make sure Python is installed on your computer.
+
+Install the required dependencies:
 
 ```bash
-pip install pygame
+pip install -r requirements.txt
 ```
 
 Run the game:
@@ -34,6 +38,19 @@ Run the game:
 ```bash
 python runner.py
 ```
+
+### Option 2: GitHub Codespaces
+
+This project includes a Dev Container configuration that automatically installs Python 3.13 and Pygame.
+
+1. Open the GitHub repository.
+2. Click **Code → Codespaces**.
+3. Select **Create codespace on main**.
+4. The development environment will be configured automatically.
+
+No manual installation of Python, Pygame, or Docker is required.
+
+**Note:** Running the Pygame graphical interface in Codespaces requires additional graphical environment configuration.
 
 ## How It Works
 
